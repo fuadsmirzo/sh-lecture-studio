@@ -1,0 +1,60 @@
+/* Students Heaven lecture design.
+   Measured from the approved Word versions ("Students Heaven Style", "Polished"):
+   Noto Kufi Arabic · navy #1C4D8D headings · blue #4988C4 key terms and table headers ·
+   red #C40C0C only for the first column of tables · pale blue #CCE0F0 / #EEF4FA fills · A4 with 19 mm margins.
+   Change colours here only with the owner's OK: this file IS the house style. */
+.sh-doc{font-family:'Noto Kufi Arabic','Helvetica Neue',Arial,sans-serif;font-size:11pt;line-height:2.2;color:#1a1a1a;direction:rtl;text-align:right;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+.sh-doc *{box-sizing:border-box}
+
+/* title block: pale blue box, subject above, lecture title below; faculty line as a small tag under it */
+.sh-doc .title{background:#CCE0F0;padding:13pt 10pt;text-align:center;margin:0 0 8pt}
+.sh-doc .title .t1{font-size:16pt;font-weight:700;color:#1C4D8D;line-height:1.6;margin-bottom:3pt}
+.sh-doc .title .t2{font-size:20pt;font-weight:700;color:#1C4D8D;line-height:1.55}
+.sh-doc .tag{display:inline-block;min-width:4cm;margin:0 0 14pt;padding:2pt 8pt;border:.75pt solid #B8CCE4;background:#F4F8FC;color:#6F8FBF;font-size:10pt;font-weight:700;text-align:center}
+
+/* chapter bar */
+.sh-doc h2{background:#1C4D8D;color:#fff;font-size:14pt;font-weight:700;line-height:1.6;padding:6pt 10pt;margin:22pt 0 12pt;break-after:avoid;page-break-after:avoid}
+/* section heading */
+.sh-doc h3{color:#1C4D8D;font-size:13pt;font-weight:700;line-height:1.75;margin:16pt 0 6pt;break-after:avoid;page-break-after:avoid}
+.sh-doc h4{color:#4988C4;font-size:11.5pt;font-weight:700;margin:9pt 0 3pt;break-after:avoid;page-break-after:avoid}
+
+.sh-doc p{margin:0 0 5pt}
+/* key terms */
+.sh-doc r{color:#4988C4;font-weight:700}
+
+/* bullets */
+.sh-doc ul{margin:2pt 0 6pt;padding:0 18pt 0 0;list-style:none}
+.sh-doc ul li{position:relative;margin:0 0 4.5pt}
+.sh-doc ul li::before{content:'';position:absolute;right:-13pt;top:1em;width:5pt;height:5pt;border-radius:50%;background:#4988C4}
+.sh-doc ul ul{margin:2pt 0}
+.sh-doc ul ul li::before{background:#fff;border:1pt solid #4988C4;width:4.5pt;height:4.5pt}
+/* numbered lists: blue numbers as in the Word versions */
+.sh-doc ol{margin:2pt 0 6pt;padding:0;list-style:none}
+.sh-doc ol li{position:relative;padding-right:18pt;margin:0 0 4.5pt}
+.sh-doc ol li::before{content:attr(data-n) '.';position:absolute;right:0;top:0;color:#4988C4;font-weight:700}
+
+/* tables: thin grid, blue header, alternating pale blue rows, red first column */
+.sh-doc table{width:100%;border-collapse:collapse;margin:6pt 0 10pt;font-size:10.5pt;line-height:1.85}
+.sh-doc th,.sh-doc td{border:.5pt solid #000;padding:3.5pt 6pt;vertical-align:middle;text-align:right}
+.sh-doc thead th{background:#4988C4;color:#fff;font-weight:700;font-size:11pt}
+.sh-doc thead th r{color:#fff}
+.sh-doc tbody tr:nth-child(odd) td{background:#EEF4FA}
+.sh-doc tbody tr:nth-child(even) td{background:#fff}
+.sh-doc td:first-child{color:#C40C0C;font-weight:700;width:24%}
+.sh-doc td:first-child r{color:#C40C0C}
+.sh-doc tr{break-inside:avoid;page-break-inside:avoid}
+.sh-doc thead{display:table-header-group}
+.sh-doc td p{margin:0}
+
+/* note / warning boxes */
+.sh-doc .note,.sh-doc .warn{background:#EEF4FA;border-right:4pt solid #1C4D8D;padding:6pt 10pt;margin:8pt 0 10pt;break-inside:avoid;page-break-inside:avoid}
+.sh-doc .warn{border-right-color:#C40C0C;background:#FDF1F1}
+
+.sh-doc .fig{margin:8pt 0 10pt;text-align:center;break-inside:avoid;page-break-inside:avoid}
+.sh-doc .fig img{max-width:100%;max-height:150mm;object-fit:contain}
+.sh-doc mark.add{background:#ffd5d0;color:#a01b10;outline:2px solid #e0473a;border-radius:3px;text-decoration:line-through}
+
+@page{size:A4;margin:19mm 19mm 20mm 19mm;
+  @bottom-center{content:counter(page);font-family:'Noto Kufi Arabic','Helvetica Neue',Arial;font-size:9pt;color:#4988C4;font-weight:700;}}
+.sh-doc bdi{white-space:nowrap}
